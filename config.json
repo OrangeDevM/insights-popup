@@ -1,0 +1,13 @@
+{
+  "hotkey": "Alt+X",
+  "position": "bottom-right",
+  "margin": 24,
+  "opacity": 0.92,
+  "toast_seconds": 4.5,
+  "always_show_while_recording": false,
+  "show_on_game_launch": true,
+  "show_on_start_app": true,
+  "sound": true,
+  "insights_log_path": "",
+  "library_path": ""
+}
