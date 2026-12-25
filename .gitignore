@@ -1,0 +1,13 @@
+# Build & bytecode artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# Compiled binary (publish via GitHub Releases instead)
+InsightsPopup.exe
+
+# Local machine shortcuts & logs
+*.lnk
+*.log
